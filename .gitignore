@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+dist/
+build/
+data/raw/
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+.DS_Store
+*.log
